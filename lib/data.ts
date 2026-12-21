@@ -209,3 +209,17 @@ export const certPrep: CertPrep[] = [
   { provider: "Microsoft", badge: "MS", name: "Azure AI Fundamentals", code: "AI-900", track: "AI & Machine Learning", color: "#0078d4" },
   { provider: "IBM", name: "Data Science Professional Certificate", track: "Data Science", color: "#1f70c1" },
 ];
+
+/* ---------- Projects ---------- */
+
+export type ProjectIcon = "chat" | "chart" | "store" | "trophy" | "leaf" | "users" | "resume";
+
+export const projects: { title: string; text: string; icon: ProjectIcon; track: string }[] = [
+  { title: "PDF chatbot with RAG", text: "Ask questions of any PDF using embeddings, a vector store and an LLM", icon: "chat", track: "Generative AI" },
+  { title: "IPL match analysis", text: "Using ball-by-ball data to uncover player form, venues and winning strategies", icon: "trophy", track: "Data Science" },
+  { title: "Retail sales analysis", text: "SQL and Python analytics to find what drives sales growth and retention", icon: "store", track: "Data Analytics" },
+  { title: "Crop disease detection", text: "A CNN that spots plant disease from a leaf photo, deployed as a web app", icon: "leaf", track: "Deep Learning" },
+  { title: "Stock trend forecaster", text: "Time-series models that predict price trends and explain their confidence", icon: "chart", track: "Machine Learning" },
+  { title: "Customer churn predictor", text: "Classify which customers are likely to leave and why, with a live dashboard", icon: "users", track: "Machine Learning" },
+  { title: "AI resume screener", text: "A full-stack app that ranks resumes against a job description using LLMs", icon: "resume", track: "Full-Stack + AI" },
+];

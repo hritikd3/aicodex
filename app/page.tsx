@@ -7,6 +7,7 @@ import Enquiry from "@/components/Enquiry";
 import Motion from "@/components/Motion";
 import BrandWordmark from "@/components/BrandWordmark";
 import Certifications from "@/components/Certifications";
+import Projects from "@/components/Projects";
 import {
   techStack, features, journey, mentors, testimonials,
   PHONE, PHONE_DISPLAY, WHATSAPP, CITY,
@@ -39,6 +40,8 @@ export default function Home() {
         </section>
 
         <Courses />
+
+        <Projects />
 
         {/* Why AICodex — bento */}
         <section className="section why" id="why">
