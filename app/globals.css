@@ -468,6 +468,38 @@ main, header, footer { position: relative; z-index: 1; }
   .featured-quote { padding: 40px 26px; }
   .footer-grid { grid-template-columns: 1fr; }
 }
+/* ---------- giant brand wordmark ---------- */
+@property --mx { syntax: "<percentage>"; inherits: true; initial-value: -20%; }
+@property --my { syntax: "<percentage>"; inherits: true; initial-value: 50%; }
+.brand-mark {
+  --mx: -20%; --my: 50%;
+  margin-top: 40px; overflow: hidden; text-align: center; user-select: none;
+  line-height: 0.78; padding-top: 0.06em;
+}
+.brand-mark-text {
+  display: inline-block;
+  font-family: var(--font-display), sans-serif; font-weight: 800;
+  font-size: clamp(64px, 19.5vw, 300px); letter-spacing: -0.05em;
+  background-image:
+    radial-gradient(circle at var(--mx) var(--my), #fff 0%, var(--orange-2) 9%, rgba(242,106,33,0.35) 20%, transparent 34%),
+    linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.03));
+  background-size: 140% 220%, 100% 100%;
+  background-position: center;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  transform: translateY(45%); opacity: 0; filter: blur(12px);
+  transition: transform 1.4s var(--ease), opacity 1.2s var(--ease), filter 1.2s var(--ease);
+}
+.brand-mark.is-in .brand-mark-text {
+  transform: none; opacity: 1; filter: none;
+  animation: brand-sweep 6s ease-in-out 0.8s infinite;
+}
+.brand-mark.tracking .brand-mark-text { animation: none; transition: transform 1.4s var(--ease), opacity 1.2s var(--ease), filter 1.2s var(--ease); }
+@keyframes brand-sweep {
+  0%   { --mx: -20%; --my: 35%; }
+  50%  { --mx: 120%; --my: 65%; }
+  100% { --mx: -20%; --my: 35%; }
+}
 @media (prefers-reduced-motion: reduce) {
+  .brand-mark .brand-mark-text { --mx: 50%; --my: 50%; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }

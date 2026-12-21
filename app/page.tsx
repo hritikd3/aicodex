@@ -5,6 +5,7 @@ import Courses from "@/components/Courses";
 import Faq from "@/components/Faq";
 import Enquiry from "@/components/Enquiry";
 import Motion from "@/components/Motion";
+import BrandWordmark from "@/components/BrandWordmark";
 import {
   techStack, features, journey, mentors, testimonials,
   PHONE, PHONE_DISPLAY, WHATSAPP, CITY,
@@ -259,6 +260,7 @@ export default function Home() {
           <span>© 2026 AICodex Academy. All rights reserved.</span>
           <span>Made with ♥ in Indore</span>
         </div>
+        <BrandWordmark />
       </footer>
 
       <div className="fab">
