@@ -6,6 +6,7 @@ import Faq from "@/components/Faq";
 import Enquiry from "@/components/Enquiry";
 import Motion from "@/components/Motion";
 import BrandWordmark from "@/components/BrandWordmark";
+import Certifications from "@/components/Certifications";
 import {
   techStack, features, journey, mentors, testimonials,
   PHONE, PHONE_DISPLAY, WHATSAPP, CITY,
@@ -110,6 +111,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <Certifications />
 
         {/* Mentors */}
         <section className="section mentors" id="mentors">

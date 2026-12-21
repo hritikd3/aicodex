@@ -165,3 +165,47 @@ export const faqs = [
   { q: "Will I get a certificate?", a: "Yes. You receive an AICodex Academy certificate on completion, plus a public project portfolio that matters even more to recruiters." },
   { q: "Can I attend a demo class before enrolling?", a: "Yes! Book a free demo class and a counselling session — no payment, no pressure." },
 ];
+
+/* ---------- Certification ---------- */
+
+/**
+ * Featured certificate shown in the big panel. Set `image` to a file in
+ * /public (e.g. "/certificates/nsdc.webp") to show a real scanned
+ * certificate; leave it empty to show the built-in AICodex certificate.
+ * Only list accreditations AICodex actually holds.
+ */
+export const featuredCertificate: {
+  kicker: string;
+  title: string;
+  text: string;
+  points: string[];
+  image?: string;
+  imageAlt?: string;
+} = {
+  kicker: "Your certificate",
+  title: "AICodex Certificate of Completion",
+  text: "Every learner who completes a track earns a verifiable AICodex certificate, backed by a public portfolio of the projects they built.",
+  points: [
+    "Unique certificate ID on every certificate",
+    "Lists the projects you shipped, not just hours attended",
+    "Ready to add to LinkedIn and your resume",
+  ],
+};
+
+export type CertPrep = {
+  provider: string;
+  /** Short text inside the hexagon badge; defaults to provider. */
+  badge?: string;
+  name: string;
+  code?: string;
+  track: string;
+  color: string;
+};
+
+/** Industry exams our tracks prepare learners for. Keep in step with the syllabus. */
+export const certPrep: CertPrep[] = [
+  { provider: "AWS", name: "Certified Cloud Practitioner", code: "CLF-C02", track: "Full-Stack & Cloud", color: "#ff9900" },
+  { provider: "AWS", name: "Certified AI Practitioner", code: "AIF-C01", track: "Generative AI & LLMs", color: "#ff9900" },
+  { provider: "Microsoft", badge: "MS", name: "Azure AI Fundamentals", code: "AI-900", track: "AI & Machine Learning", color: "#0078d4" },
+  { provider: "IBM", name: "Data Science Professional Certificate", track: "Data Science", color: "#1f70c1" },
+];
