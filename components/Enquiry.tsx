@@ -5,7 +5,7 @@ import { courseTracks, PHONE } from "@/lib/data";
 
 const allCourses = Object.values(courseTracks).flatMap((t) => t.courses.map((c) => c.title));
 
-export default function Enquiry() {
+export default function Enquiry({ course = allCourses[0] }: { course?: string }) {
   const [sent, setSent] = useState(false);
 
   return (
@@ -43,7 +43,7 @@ export default function Enquiry() {
         </label>
         <label>
           Course
-          <select name="course" defaultValue={allCourses[0]}>
+          <select name="course" defaultValue={course}>
             {allCourses.map((c) => (
               <option key={c}>{c}</option>
             ))}

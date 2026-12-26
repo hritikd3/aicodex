@@ -63,7 +63,11 @@ export default function Courses() {
               </ul>
               <div className="course-foot">
                 <a href="#enquire" className="btn btn-primary btn-sm">Enquire now</a>
-                <a href="#enquire" className="link-arrow">Download syllabus →</a>
+                {c.slug ? (
+                  <a href={`/courses/${c.slug}`} className="link-arrow" aria-label={`View ${c.title} course`}>View course →</a>
+                ) : (
+                  <a href="#enquire" className="link-arrow">Ask for syllabus →</a>
+                )}
               </div>
             </article>
           ))}

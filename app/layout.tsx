@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Sora, Inter } from "next/font/google";
+import { PHONE_DISPLAY } from "@/lib/data";
 import "./globals.css";
 
 const display = Sora({
@@ -14,9 +15,9 @@ const body = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "AICodex Academy — AI & Coding Institute in Indore",
+  title: "AICodex Academy — AI & Coding Institute, Live Online & Offline",
   description:
-    "AICodex Academy, Indore: learn AI, Full-Stack Development, Data Science and Generative AI with live mentors, real projects and placement support. Call 89821 20451.",
+    `Learn AI, Full-Stack Development, Data Science and Generative AI from anywhere in the world with live mentors, real projects and placement support. Call ${PHONE_DISPLAY}.`,
   icons: { icon: "/favicon.ico" },
 };
 

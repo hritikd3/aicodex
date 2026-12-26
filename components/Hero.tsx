@@ -6,7 +6,7 @@ import { roles, PHONE, PHONE_DISPLAY } from "@/lib/data";
 const codeLines = [
   { t: "from aicodex import Mentor, You", c: "kw" },
   { t: "", c: "" },
-  { t: "you = You(city=\"Indore\", skills=[])", c: "" },
+  { t: "you = You(city=\"Anywhere\", skills=[])", c: "" },
   { t: "mentor = Mentor.assign(you)", c: "" },
   { t: "", c: "" },
   { t: "for week in range(24):", c: "kw" },
@@ -64,7 +64,7 @@ export default function Hero() {
       <div className="container hero-inner">
         <div className="hero-copy">
           <div className="eyebrow hero-in" style={{ animationDelay: "0ms" }}>
-            <span className="eyebrow-dot" /> Indore&apos;s AI-first coding institute
+            <span className="eyebrow-dot" /> AI-first coding institute for learners worldwide
           </div>
 
           <h1 className="hero-title">
@@ -85,7 +85,7 @@ export default function Hero() {
               </span>
             </span>
             <br />
-            with live mentors, real AI projects and placement support — right here in Indore.
+            with live mentors, real AI projects and placement support — from anywhere in the world.
           </p>
 
           <div className="hero-actions hero-in" style={{ animationDelay: "700ms" }}>
@@ -105,7 +105,7 @@ export default function Hero() {
             </div>
             <div>
               <strong>★★★★★ 4.9/5</strong>
-              <small>loved by learners across Indore</small>
+              <small>loved by our learners</small>
             </div>
           </div>
         </div>

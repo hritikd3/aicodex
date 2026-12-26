@@ -1,7 +1,7 @@
-export const PHONE = "8982120451";
-export const PHONE_DISPLAY = "+91 89821 20451";
+export const PHONE = "9039540063";
+export const PHONE_DISPLAY = "+91 90395 40063";
 export const WHATSAPP = `https://wa.me/91${PHONE}`;
-export const CITY = "Indore, Madhya Pradesh";
+export const ADDRESS = "Tulsi Tower, Geeta Bhawan, Indore, MP";
 
 export const roles = [
   "AI Engineer",
@@ -17,6 +17,8 @@ export const techStack = [
 ];
 
 export type Course = {
+  /** Set when the course has its own page in lib/courses.ts. */
+  slug?: string;
   title: string;
   tag: string;
   duration: string;
@@ -32,6 +34,7 @@ export const courseTracks: Record<string, { label: string; blurb: string; course
     blurb: "Get industry-ready before your final year ends.",
     courses: [
       {
+        slug: "ai-machine-learning",
         title: "AI & Machine Learning Career Track",
         tag: "Flagship",
         duration: "6 months",
@@ -63,6 +66,7 @@ export const courseTracks: Record<string, { label: string; blurb: string; course
     blurb: "Upskill on weekends. Switch to an AI-first role.",
     courses: [
       {
+        slug: "generative-ai",
         title: "Generative AI & LLM Engineering",
         tag: "New 2027",
         duration: "3 months",
@@ -72,6 +76,7 @@ export const courseTracks: Record<string, { label: string; blurb: string; course
         hot: true,
       },
       {
+        slug: "data-science",
         title: "Data Science & Analytics",
         tag: "Career Switch",
         duration: "5 months",
@@ -94,10 +99,11 @@ export const courseTracks: Record<string, { label: string; blurb: string; course
     blurb: "Start early. Think like a creator, not a consumer.",
     courses: [
       {
+        slug: "python-ai-basics",
         title: "Young Coders: Python & AI Basics",
         tag: "Ages 11–17",
         duration: "3 months",
-        mode: "Offline, Indore",
+        mode: "Offline at centre",
         level: "No experience needed",
         points: ["Logic, Python & fun games", "Build a mini chatbot", "Parent progress reports"],
         hot: true,
@@ -106,7 +112,7 @@ export const courseTracks: Record<string, { label: string; blurb: string; course
         title: "Robotics & AI Explorers",
         tag: "Hands-on",
         duration: "2 months",
-        mode: "Offline, Indore",
+        mode: "Offline at centre",
         level: "Class 6–10",
         points: ["Sensors, Arduino & logic", "AI vision mini-projects", "Showcase day for parents"],
       },
@@ -124,7 +130,7 @@ export const courseTracks: Record<string, { label: string; blurb: string; course
 
 export const features = [
   { icon: "🧠", title: "AI-first curriculum", text: "Every course teaches you to code with AI copilots, not against them — the way modern teams actually work.", big: true },
-  { icon: "🏫", title: "Real classroom in Indore", text: "Learn face-to-face in our lab, with live online backup for every session." },
+  { icon: "🏫", title: "Learn from anywhere", text: "Join live online from anywhere in the world, or learn face-to-face in our lab." },
   { icon: "🧑‍🏫", title: "1:1 doubt support", text: "Stuck at 11 PM? Mentors and TAs resolve doubts within hours, not days." },
   { icon: "🚀", title: "Build, don't just watch", text: "Ship real projects to a public portfolio that recruiters can open and click." },
   { icon: "🎯", title: "Placement cell", text: "Resume reviews, mock interviews, referrals and hiring drives until you get placed.", big: true },
@@ -139,18 +145,39 @@ export const journey = [
   { step: "05", title: "Get hired", text: "Mock interviews, resume polishing and referrals through our placement cell." },
 ];
 
-export const mentors = [
-  { name: "Arjun Mehta", role: "Lead Mentor — AI & ML", exp: "10+ yrs in industry", hue: 18 },
-  { name: "Neha Sharma", role: "Full-Stack Lead", exp: "8+ yrs building products", hue: 230 },
-  { name: "Rahul Verma", role: "Data Science Mentor", exp: "7+ yrs in analytics", hue: 160 },
-  { name: "Priya Jain", role: "DSA & Interview Coach", exp: "6+ yrs, 1,000+ mocks taken", hue: 280 },
+export type Mentor = {
+  name: string;
+  role: string;
+  /** Short highlight shown in the pill, e.g. "14+ yrs in IT". */
+  exp: string;
+  /** One or two short sentences. */
+  bio: string;
+  /** Full image URL, or a file in /public such as "/mentors/name.jpg". Initials show while empty. */
+  photo?: string;
+  linkedin: string;
+  hue: number;
+};
+
+export const mentors: Mentor[] = [
+  { name: "Mahendra Patel", role: "Azure Solution Architect & AI Mentor", exp: "14+ yrs in IT",
+    bio: "Microsoft Certified Trainer who designs secure, scalable cloud and AI solutions for enterprises. Teaches Azure, Generative AI, AI agents and Copilot.",
+    linkedin: "https://www.linkedin.com/in/mahendra-patel-a93b3168", hue: 18 },
+  { name: "Shazia Umar", role: "Data Science & Analytics Mentor", exp: "9+ yrs in teaching",
+    bio: "Faculty lecturer at IET, DAVV, and a former machine learning engineer. Makes Python, Power BI and Tableau easy to learn and use.",
+    photo: "https://i.ibb.co/1GLQNWKT/trainer-sazia.png", linkedin: "https://www.linkedin.com/in/shazia-umar-2b0037251/", hue: 280 },
+  { name: "Swapnil Purohit", role: "Data Science Instructor", exp: "Certified in Data Science",
+    bio: "An engineer who turns raw data into clear business insights. Teaches Python, SQL, Excel and Power BI through real-world datasets.",
+    photo: "/mentors/swapnil-purohit.jpg", linkedin: "https://www.linkedin.com/in/swapnil-purohit/", hue: 230 },
+  { name: "Alankar Kharbadikar", role: "Machine Learning Engineer & Mentor", exp: "5 yrs in ML",
+    bio: "Builds computer vision and language models for real business problems. Teaches deep learning, Transformers and Python backends.",
+    photo: "/mentors/alankar-kharbadikar.jpg", linkedin: "https://www.linkedin.com/in/alankar-kharbadikar/", hue: 160 },
 ];
 
 export const testimonials = [
   { name: "Aditya Patel", course: "AI & ML Career Track", role: "Now: ML Engineer", text: "I came in knowing only basic C. Six months later I was deploying my own computer-vision model. The mentors never let me give up." },
   { name: "Sneha Rathore", course: "Full-Stack Development", role: "Now: Frontend Developer", text: "The projects were real, not copy-paste tutorials. My portfolio did the talking in every interview I gave." },
   { name: "Vikas Choudhary", course: "Generative AI & LLMs", role: "Switched from Sales to AI", text: "Weekend batches fit my job perfectly. I built a RAG chatbot for my own company and got promoted into the tech team." },
-  { name: "Riya Agrawal", course: "Data Science & Analytics", role: "Now: Data Analyst", text: "SQL and Power BI felt scary before AICodex. The way they break things down step by step is honestly unmatched in Indore." },
+  { name: "Riya Agrawal", course: "Data Science & Analytics", role: "Now: Data Analyst", text: "SQL and Power BI felt scary before AICodex. The way they break things down step by step is honestly unmatched." },
   { name: "Mohit Soni", course: "DSA with Java", role: "Now: Software Engineer", text: "The weekly contests and mock interviews gave me the confidence I was missing. I cracked my first product-company offer." },
   { name: "Anjali Tiwari", course: "Full-Stack Development", role: "Now: Freelance Developer", text: "Learning to code with AI tools changed everything. I deliver client websites in half the time now." },
   { name: "Mrs. Kavita Joshi", course: "Parent — Young Coders", role: "Mother of a Class 8 student", text: "My son built a chatbot and a game in three months. He now spends screen time creating, not just scrolling." },
@@ -159,9 +186,9 @@ export const testimonials = [
 
 export const faqs = [
   { q: "I have no coding background. Can I join?", a: "Absolutely. Most of our learners start from zero. Every track begins with foundations, and mentors move at a pace where nobody is left behind." },
-  { q: "Are classes offline or online?", a: "Both. You can attend at our Indore centre or join the same session live online. Every class is also recorded so you can revise anytime." },
+  { q: "Are classes offline or online?", a: "Both. Join live online from anywhere in the world, or attend the same session at our centre. Every class is also recorded so you can revise anytime." },
   { q: "Do you provide placement support?", a: "Yes. Our placement cell runs resume reviews, mock interviews, portfolio reviews and referral drives, and keeps supporting you until you land a role." },
-  { q: "What are the fees? Is EMI available?", a: "Fees depend on the track and duration. No-cost EMI and merit scholarships are available. Call or WhatsApp us on +91 89821 20451 for the current fee structure." },
+  { q: "What are the fees? Is EMI available?", a: `Fees depend on the track and duration. No-cost EMI and merit scholarships are available. Call or WhatsApp us on ${PHONE_DISPLAY} for the current fee structure.` },
   { q: "Will I get a certificate?", a: "Yes. You receive an AICodex Academy certificate on completion, plus a public project portfolio that matters even more to recruiters." },
   { q: "Can I attend a demo class before enrolling?", a: "Yes! Book a free demo class and a counselling session — no payment, no pressure." },
 ];

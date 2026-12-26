@@ -1,21 +1,17 @@
-import Image from "next/image";
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import Courses from "@/components/Courses";
 import Faq from "@/components/Faq";
 import Enquiry from "@/components/Enquiry";
 import Motion from "@/components/Motion";
-import BrandWordmark from "@/components/BrandWordmark";
+import Footer from "@/components/Footer";
+import MentorCard, { initials } from "@/components/MentorCard";
 import Certifications from "@/components/Certifications";
 import Projects from "@/components/Projects";
 import {
   techStack, features, journey, mentors, testimonials,
-  PHONE, PHONE_DISPLAY, WHATSAPP, CITY,
+  PHONE, PHONE_DISPLAY, WHATSAPP, ADDRESS,
 } from "@/lib/data";
-
-function initials(name: string) {
-  return name.replace(/^Mrs?\.\s*/, "").split(" ").map((p) => p[0]).slice(0, 2).join("");
-}
 
 export default function Home() {
   const half = Math.ceil(testimonials.length / 2);
@@ -125,16 +121,7 @@ export default function Home() {
               <h2>Mentors who&apos;ve <span className="gradient-text">built it</span>, not just read it.</h2>
             </div>
             <div className="mentor-grid">
-              {mentors.map((m, i) => (
-                <div key={m.name} className="mentor-card" data-reveal data-delay={i * 90} data-tilt>
-                  <div className="mentor-avatar" style={{ ["--h" as string]: m.hue }}>
-                    <span>{initials(m.name)}</span>
-                  </div>
-                  <h3>{m.name}</h3>
-                  <p className="mentor-role">{m.role}</p>
-                  <span className="mentor-exp">{m.exp}</span>
-                </div>
-              ))}
+              {mentors.map((m, i) => <MentorCard key={m.name} m={m} delay={i * 90} />)}
             </div>
           </div>
         </section>
@@ -145,7 +132,7 @@ export default function Home() {
             <div className="section-head" data-reveal>
               <span className="kicker">Success stories</span>
               <h2>Real learners. <span className="gradient-text">Real comebacks.</span></h2>
-              <p>Students, professionals and parents from Indore share what changed for them.</p>
+              <p>Students, professionals and parents share what changed for them.</p>
             </div>
             <figure className="featured-quote" data-reveal>
               <span className="big-quote" aria-hidden>“</span>
@@ -182,18 +169,18 @@ export default function Home() {
           <div className="container campus-grid">
             <div data-reveal>
               <span className="kicker">Visit us</span>
-              <h2>A real lab in the <span className="gradient-text">heart of Indore.</span></h2>
+              <h2>Visit our lab, or <span className="gradient-text">join from anywhere.</span></h2>
               <p>Walk in for a free counselling session, meet the mentors, and sit in on a live class. Bring your questions — and your curiosity.</p>
               <ul className="contact-list">
-                <li><span>📍</span><div><strong>AICodex Academy</strong><small>{CITY}</small></div></li>
+                <li><span>📍</span><div><strong>AICodex Academy</strong><small>{ADDRESS}</small></div></li>
                 <li><span>📞</span><div><strong><a href={`tel:+91${PHONE}`}>{PHONE_DISPLAY}</a></strong><small>Mon–Sat, 9 AM – 8 PM</small></div></li>
                 <li><span>💬</span><div><strong><a href={WHATSAPP} target="_blank" rel="noreferrer">Chat on WhatsApp</a></strong><small>Quick replies on fees & batches</small></div></li>
               </ul>
             </div>
             <div className="map-card" data-reveal data-delay="120">
               <iframe
-                title="AICodex Academy, Indore"
-                src="https://www.google.com/maps?q=Indore,+Madhya+Pradesh&output=embed"
+                title="Map showing AICodex Academy"
+                src={`https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />
@@ -222,7 +209,7 @@ export default function Home() {
               <p>Limited seats per batch so every learner gets real mentor time. Reserve yours today.</p>
               <ul className="cta-checks">
                 <li>Free demo class & career counselling</li>
-                <li>Offline in Indore or live online</li>
+                <li>Live online from anywhere, or at our centre</li>
                 <li>No-cost EMI & scholarships</li>
               </ul>
               <div className="cta-call">
@@ -234,45 +221,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="footer">
-        <div className="container footer-grid">
-          <div>
-            <Image src="/logo-clear.png" alt="AICodex Academy" width={200} height={49} className="footer-logo" />
-            <p>Indore&apos;s AI-first coding institute. We turn curious learners into confident builders.</p>
-          </div>
-          <div>
-            <h4>Courses</h4>
-            <a href="#courses">AI & Machine Learning</a>
-            <a href="#courses">Full-Stack Development</a>
-            <a href="#courses">Generative AI & LLMs</a>
-            <a href="#courses">Data Science</a>
-            <a href="#courses">Young Coders</a>
-          </div>
-          <div>
-            <h4>Academy</h4>
-            <a href="#why">Why AICodex</a>
-            <a href="#mentors">Mentors</a>
-            <a href="#stories">Success Stories</a>
-            <a href="#faq">FAQs</a>
-          </div>
-          <div>
-            <h4>Contact</h4>
-            <a href={`tel:+91${PHONE}`}>{PHONE_DISPLAY}</a>
-            <a href={WHATSAPP} target="_blank" rel="noreferrer">WhatsApp us</a>
-            <span>{CITY}</span>
-          </div>
-        </div>
-        <div className="container footer-bottom">
-          <span>© 2026 AICodex Academy. All rights reserved.</span>
-          <span>Made with ♥ in Indore</span>
-        </div>
-        <BrandWordmark />
-      </footer>
-
-      <div className="fab">
-        <a href={WHATSAPP} target="_blank" rel="noreferrer" className="fab-wa" aria-label="WhatsApp">💬</a>
-        <a href={`tel:+91${PHONE}`} className="fab-call" aria-label="Call">📞</a>
-      </div>
+      <Footer />
 
       <Motion />
     </>

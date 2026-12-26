@@ -5,12 +5,12 @@ import { useState } from "react";
 import { PHONE, PHONE_DISPLAY } from "@/lib/data";
 
 const links = [
-  { href: "#courses", label: "Courses" },
-  { href: "#why", label: "Why AICodex" },
-  { href: "#journey", label: "Journey" },
-  { href: "#mentors", label: "Mentors" },
-  { href: "#stories", label: "Success Stories" },
-  { href: "#campus", label: "Campus" },
+  { href: "/#courses", label: "Courses" },
+  { href: "/#why", label: "Why AICodex" },
+  { href: "/#journey", label: "Journey" },
+  { href: "/#mentors", label: "Mentors" },
+  { href: "/#stories", label: "Success Stories" },
+  { href: "/#campus", label: "Campus" },
 ];
 
 export default function Navbar() {
@@ -21,7 +21,7 @@ export default function Navbar() {
         <div className="marquee-inner">
           {Array.from({ length: 2 }).map((_, i) => (
             <span key={i}>
-              🚀 New AI batches starting January 2027 &nbsp;•&nbsp; 🎓 Free demo class at our Indore centre &nbsp;•&nbsp;
+              🚀 New AI batches starting January 2027 &nbsp;•&nbsp; 🎓 Free demo class, online or at our centre &nbsp;•&nbsp;
               📞 Call {PHONE_DISPLAY} &nbsp;•&nbsp; 💸 No-cost EMI & merit scholarships available &nbsp;•&nbsp;
             </span>
           ))}
@@ -29,7 +29,7 @@ export default function Navbar() {
       </div>
       <header id="site-nav" className={`nav ${open ? "open" : ""}`}>
         <div className="container nav-inner">
-          <a href="#top" className="brand" aria-label="AICodex Academy home">
+          <a href="/#top" className="brand" aria-label="AICodex Academy home">
             <Image src="/logo-clear.png" alt="AICodex Academy" width={196} height={48} priority />
           </a>
           <nav className="nav-links">
