@@ -1,5 +1,6 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
+import Companies from "@/components/Companies";
 import Courses from "@/components/Courses";
 import Faq from "@/components/Faq";
 import Enquiry from "@/components/Enquiry";
@@ -34,6 +35,8 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <Companies />
 
         <Courses />
 

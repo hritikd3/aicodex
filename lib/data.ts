@@ -16,6 +16,19 @@ export const techStack = [
   "Node.js", "MongoDB", "SQL", "Pandas", "Docker", "Git & GitHub", "Java", "DSA", "AWS",
 ];
 
+/** Logos in the "top companies" section. Add a transparent PNG or SVG to /public/companies and list it here. */
+export const companies = [
+  { name: "Google", logo: "/companies/google.png", width: 186, height: 67 },
+  { name: "Amazon", logo: "/companies/amazon.png", width: 198, height: 65 },
+  { name: "Microsoft", logo: "/companies/microsoft.png", width: 201, height: 48 },
+  { name: "Netflix", logo: "/companies/netflix.png", width: 170, height: 50 },
+  { name: "Goldman Sachs", logo: "/companies/goldman-sachs.png", width: 187, height: 80 },
+  { name: "Flipkart", logo: "/companies/flipkart.png", width: 200, height: 56 },
+  { name: "PayPal", logo: "/companies/paypal.png", width: 182, height: 50 },
+  { name: "Swiggy", logo: "/companies/swiggy.png", width: 202, height: 62 },
+  { name: "Zomato", logo: "/companies/zomato.png", width: 182, height: 43 },
+];
+
 export type Course = {
   /** Set when the course has its own page in lib/courses.ts. */
   slug?: string;
