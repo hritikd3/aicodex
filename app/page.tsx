@@ -47,7 +47,7 @@ export default function Home() {
           <div className="parallax-blob" data-speed="0.18" aria-hidden />
           <div className="container">
             <div className="section-head" data-reveal>
-              <span className="kicker">Why AICodex</span>
+              <span className="kicker">Why AICodeX</span>
               <h2>We don&apos;t make you watch videos. <br /><span className="gradient-text">We make you build.</span></h2>
             </div>
             <div className="bento">
@@ -140,7 +140,7 @@ export default function Home() {
             <figure className="featured-quote" data-reveal>
               <span className="big-quote" aria-hidden>“</span>
               <blockquote>
-                I failed two campus interviews before AICodex. Six months, twelve projects and countless mock
+                I failed two campus interviews before AICodeX. Six months, twelve projects and countless mock
                 interviews later, I walked into my third one knowing I&apos;d get it — and I did.
               </blockquote>
               <figcaption>
@@ -175,14 +175,14 @@ export default function Home() {
               <h2>Visit our lab, or <span className="gradient-text">join from anywhere.</span></h2>
               <p>Walk in for a free counselling session, meet the mentors, and sit in on a live class. Bring your questions — and your curiosity.</p>
               <ul className="contact-list">
-                <li><span>📍</span><div><strong>AICodex Academy</strong><small>{ADDRESS}</small></div></li>
+                <li><span>📍</span><div><strong>AICodeX Academy</strong><small>{ADDRESS}</small></div></li>
                 <li><span>📞</span><div><strong><a href={`tel:+91${PHONE}`}>{PHONE_DISPLAY}</a></strong><small>Mon–Sat, 9 AM – 8 PM</small></div></li>
                 <li><span>💬</span><div><strong><a href={WHATSAPP} target="_blank" rel="noreferrer">Chat on WhatsApp</a></strong><small>Quick replies on fees & batches</small></div></li>
               </ul>
             </div>
             <div className="map-card" data-reveal data-delay="120">
               <iframe
-                title="Map showing AICodex Academy"
+                title="Map showing AICodeX Academy"
                 src={`https://www.google.com/maps?q=${encodeURIComponent(ADDRESS)}&output=embed`}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"

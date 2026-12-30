@@ -11,7 +11,7 @@ export default function Footer() {
       <footer className="footer">
         <div className="container footer-grid">
           <div>
-            <Image src="/logo-clear.png" alt="AICodex Academy" width={200} height={49} className="footer-logo" />
+            <Image src="/logo-clear.png" alt="AICodeX Academy" width={200} height={49} className="footer-logo" />
             <p>An AI-first coding institute for learners worldwide. We turn curious learners into confident builders.</p>
           </div>
           <div>
@@ -21,7 +21,7 @@ export default function Footer() {
           </div>
           <div>
             <h4>Academy</h4>
-            <a href="/#why">Why AICodex</a>
+            <a href="/#why">Why AICodeX</a>
             <a href="/#mentors">Mentors</a>
             <a href="/#stories">Success Stories</a>
             <a href="/#faq">FAQs</a>
@@ -34,7 +34,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="container footer-bottom">
-          <span>© 2026 AICodex Academy. All rights reserved.</span>
+          <span>© 2026 AICodeX Academy. All rights reserved.</span>
           <span>Made with ♥ for learners everywhere</span>
         </div>
         <BrandWordmark />

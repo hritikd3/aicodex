@@ -6,7 +6,7 @@ function CertificatePreview() {
     <div className="cert-paper">
       <div className="cert-border">
         <div className="cert-top">
-          <Image src="/logo-clear.png" alt="AICodex Academy" width={150} height={37} />
+          <Image src="/logo-clear.png" alt="AICodeX Academy" width={150} height={37} />
           <span className="cert-id">ID: AICX-2026-0001</span>
         </div>
         <p className="cert-heading">Certificate of Completion</p>
@@ -24,7 +24,7 @@ function CertificatePreview() {
           </div>
           <div>
             <span className="cert-line" />
-            <small>Director, AICodex Academy</small>
+            <small>Director, AICodeX Academy</small>
           </div>
         </div>
       </div>

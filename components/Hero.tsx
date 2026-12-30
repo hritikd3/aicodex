@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { roles, PHONE, PHONE_DISPLAY } from "@/lib/data";
 
 const codeLines = [
-  { t: "from aicodex import Mentor, You", c: "kw" },
+  { t: "from aicodeX import Mentor, You", c: "kw" },
   { t: "", c: "" },
   { t: "you = You(city=\"Anywhere\", skills=[])", c: "" },
   { t: "mentor = Mentor.assign(you)", c: "" },
@@ -114,7 +114,7 @@ export default function Hero() {
           <div className="editor depth-2">
             <div className="editor-bar">
               <i /> <i /> <i />
-              <span>career.py — AICodex</span>
+              <span>career.py — AICodeX</span>
             </div>
             <pre className="editor-body">
               {codeLines.map((l, i) => {
@@ -137,7 +137,7 @@ export default function Hero() {
             <div className="fc-icon">🎉</div>
             <div>
               <strong>Offer letter received!</strong>
-              <small>ML Engineer • AICodex alumnus</small>
+              <small>ML Engineer • AICodeX alumnus</small>
             </div>
           </div>
 

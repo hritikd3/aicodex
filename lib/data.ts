@@ -190,7 +190,7 @@ export const testimonials = [
   { name: "Aditya Patel", course: "AI & ML Career Track", role: "Now: ML Engineer", text: "I came in knowing only basic C. Six months later I was deploying my own computer-vision model. The mentors never let me give up." },
   { name: "Sneha Rathore", course: "Full-Stack Development", role: "Now: Frontend Developer", text: "The projects were real, not copy-paste tutorials. My portfolio did the talking in every interview I gave." },
   { name: "Vikas Choudhary", course: "Generative AI & LLMs", role: "Switched from Sales to AI", text: "Weekend batches fit my job perfectly. I built a RAG chatbot for my own company and got promoted into the tech team." },
-  { name: "Riya Agrawal", course: "Data Science & Analytics", role: "Now: Data Analyst", text: "SQL and Power BI felt scary before AICodex. The way they break things down step by step is honestly unmatched." },
+  { name: "Riya Agrawal", course: "Data Science & Analytics", role: "Now: Data Analyst", text: "SQL and Power BI felt scary before AICodeX. The way they break things down step by step is honestly unmatched." },
   { name: "Mohit Soni", course: "DSA with Java", role: "Now: Software Engineer", text: "The weekly contests and mock interviews gave me the confidence I was missing. I cracked my first product-company offer." },
   { name: "Anjali Tiwari", course: "Full-Stack Development", role: "Now: Freelance Developer", text: "Learning to code with AI tools changed everything. I deliver client websites in half the time now." },
   { name: "Mrs. Kavita Joshi", course: "Parent — Young Coders", role: "Mother of a Class 8 student", text: "My son built a chatbot and a game in three months. He now spends screen time creating, not just scrolling." },
@@ -202,7 +202,7 @@ export const faqs = [
   { q: "Are classes offline or online?", a: "Both. Join live online from anywhere in the world, or attend the same session at our centre. Every class is also recorded so you can revise anytime." },
   { q: "Do you provide placement support?", a: "Yes. Our placement cell runs resume reviews, mock interviews, portfolio reviews and referral drives, and keeps supporting you until you land a role." },
   { q: "What are the fees? Is EMI available?", a: `Fees depend on the track and duration. No-cost EMI and merit scholarships are available. Call or WhatsApp us on ${PHONE_DISPLAY} for the current fee structure.` },
-  { q: "Will I get a certificate?", a: "Yes. You receive an AICodex Academy certificate on completion, plus a public project portfolio that matters even more to recruiters." },
+  { q: "Will I get a certificate?", a: "Yes. You receive an AICodeX Academy certificate on completion, plus a public project portfolio that matters even more to recruiters." },
   { q: "Can I attend a demo class before enrolling?", a: "Yes! Book a free demo class and a counselling session — no payment, no pressure." },
 ];
 
@@ -211,8 +211,8 @@ export const faqs = [
 /**
  * Featured certificate shown in the big panel. Set `image` to a file in
  * /public (e.g. "/certificates/nsdc.webp") to show a real scanned
- * certificate; leave it empty to show the built-in AICodex certificate.
- * Only list accreditations AICodex actually holds.
+ * certificate; leave it empty to show the built-in AICodeX certificate.
+ * Only list accreditations AICodeX actually holds.
  */
 export const featuredCertificate: {
   kicker: string;
@@ -223,8 +223,8 @@ export const featuredCertificate: {
   imageAlt?: string;
 } = {
   kicker: "Your certificate",
-  title: "AICodex Certificate of Completion",
-  text: "Every learner who completes a track earns a verifiable AICodex certificate, backed by a public portfolio of the projects they built.",
+  title: "AICodeX Certificate of Completion",
+  text: "Every learner who completes a track earns a verifiable AICodeX certificate, backed by a public portfolio of the projects they built.",
   points: [
     "Unique certificate ID on every certificate",
     "Lists the projects you shipped, not just hours attended",

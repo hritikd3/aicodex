@@ -7,7 +7,7 @@ import { useEffect, useRef } from "react";
  * background and a soft light sweeps across them; on hover the light
  * follows the cursor. It rises into view when scrolled to.
  */
-export default function BrandWordmark({ text = "AICodex" }: { text?: string }) {
+export default function BrandWordmark({ text = "AICodeX" }: { text?: string }) {
   const ref = useRef<HTMLDivElement>(null);
 
   useEffect(() => {

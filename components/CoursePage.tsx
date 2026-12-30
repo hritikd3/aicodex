@@ -14,7 +14,7 @@ const catalogue = Object.values(courseTracks).flatMap((t) => t.courses);
 
 export function courseMetadata(slug: CourseSlug): Metadata {
   const c = getCoursePage(slug);
-  return { title: `${c.name} Course — AICodex Academy`, description: c.metaDescription };
+  return { title: `${c.name} Course — AICodeX Academy`, description: c.metaDescription };
 }
 
 /** Shared layout for every course page. Content lives in lib/courses.ts. */

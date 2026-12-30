@@ -6,7 +6,7 @@ import { PHONE, PHONE_DISPLAY } from "@/lib/data";
 
 const links = [
   { href: "/#courses", label: "Courses" },
-  { href: "/#why", label: "Why AICodex" },
+  { href: "/#why", label: "Why AICodeX" },
   { href: "/#journey", label: "Journey" },
   { href: "/#mentors", label: "Mentors" },
   { href: "/#stories", label: "Success Stories" },
@@ -29,8 +29,8 @@ export default function Navbar() {
       </div>
       <header id="site-nav" className={`nav ${open ? "open" : ""}`}>
         <div className="container nav-inner">
-          <a href="/#top" className="brand" aria-label="AICodex Academy home">
-            <Image src="/logo-clear.png" alt="AICodex Academy" width={196} height={48} priority />
+          <a href="/#top" className="brand" aria-label="AICodeX Academy home">
+            <Image src="/logo-clear.png" alt="AICodeX Academy" width={196} height={48} priority />
           </a>
           <nav className="nav-links">
             {links.map((l) => (
