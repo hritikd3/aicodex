@@ -14,7 +14,7 @@ const catalogue = Object.values(courseTracks).flatMap((t) => t.courses);
 
 export function courseMetadata(slug: CourseSlug): Metadata {
   const c = getCoursePage(slug);
-  return { title: `${c.name} Course — AICodeX Academy`, description: c.metaDescription };
+  return { title: `${c.name} Course - AICodeX Academy`, description: c.metaDescription };
 }
 
 /** Shared layout for every course page. Content lives in lib/courses.ts. */
@@ -35,7 +35,7 @@ export default function CoursePage({ slug }: { slug: CourseSlug }) {
               <h1>{c.headline[0]} <span className="gradient-text">{c.headline[1]}</span></h1>
               <p className="cp-lead">{c.lead}</p>
               <div className="cp-actions">
-                <a href="#enquire" className="btn btn-primary btn-lg">Book a Free Demo Class</a>
+                <a href="#enquire" className="btn btn-primary btn-lg">Book a Free Masterclass</a>
                 <a href="#syllabus" className="btn btn-ghost btn-lg">See full syllabus</a>
               </div>
             </div>
@@ -148,9 +148,9 @@ export default function CoursePage({ slug }: { slug: CourseSlug }) {
           <div className="container cta-grid">
             <div className="cta-copy" data-reveal>
               <h2>Try {c.name} <span className="orange">free first.</span></h2>
-              <p>Attend a demo class, meet a mentor and decide after that. No payment, no pressure.</p>
+              <p>Attend a masterclass, meet a mentor and decide after that. No payment, no pressure.</p>
               <ul className="cta-checks">
-                <li>Free demo class & career counselling</li>
+                <li>Free masterclass & career counselling</li>
                 <li>{info.duration}, {info.mode.toLowerCase()}</li>
                 <li>No-cost EMI & scholarships</li>
               </ul>

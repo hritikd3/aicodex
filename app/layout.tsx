@@ -15,7 +15,7 @@ const body = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "AICodeX Academy — AI & Coding Institute, Live Online & Offline",
+  title: "AICodeX Academy - AI & Coding Institute, Live Online & Offline",
   description:
     `Learn AI, Full-Stack Development, Data Science and Generative AI from anywhere in the world with live mentors, real projects and placement support. Call ${PHONE_DISPLAY}.`,
   icons: { icon: "/favicon.ico" },

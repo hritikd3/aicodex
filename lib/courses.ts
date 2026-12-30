@@ -173,9 +173,9 @@ export const coursePages: CoursePage[] = [
       { title: "Chatbot and showcase", short: "Chatbot", weeks: 2, topics: ["Planning a conversation", "Understanding what the user types", "Adding personality", "Presenting your work"], build: "My mini chatbot, shown to parents" },
     ],
     faqs: [
-      { q: "Which class or age is this for?", a: "It is made for students aged 11 to 17, in Classes 6 to 12. We can help you choose the right starting point during the free demo class." },
+      { q: "Which class or age is this for?", a: "It is made for students aged 11 to 17, in Classes 6 to 12. We can help you choose the right starting point during the free masterclass." },
       { q: "How will I know my child is making progress?", a: "Parents receive progress reports, and students show their finished chatbot at the end of the course." },
-      { q: "Will this affect school studies?", a: "The projects are small and paced for school students. Talk to us during the demo about exam weeks, and we will help you plan." },
+      { q: "Will this affect school studies?", a: "The projects are small and paced for school students. Talk to us during the masterclass about exam weeks, and we will help you plan." },
     ],
   },
 ];

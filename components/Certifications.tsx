@@ -1,5 +1,6 @@
 import Image from "next/image";
-import { featuredCertificate as fc, certPrep } from "@/lib/data";
+import CertSlider from "@/components/CertSlider";
+import { featuredCertificate as fc, externalCertificates, certPrep } from "@/lib/data";
 
 function CertificatePreview() {
   return (
@@ -22,12 +23,23 @@ function CertificatePreview() {
           <div className="cert-seal" aria-hidden>
             <span>AICODEX<br />CERTIFIED</span>
           </div>
-          <div>
-            <span className="cert-line" />
-            <small>Director, AICodeX Academy</small>
-          </div>
         </div>
       </div>
+    </div>
+  );
+}
+
+function CertCopy({ kicker, title, text, points }: { kicker: string; title: string; text: string; points: string[] }) {
+  return (
+    <div className="cert-copy">
+      <span className="cert-kicker">{kicker}</span>
+      <h3>{title}</h3>
+      <p>{text}</p>
+      <ul>
+        {points.map((pt) => (
+          <li key={pt}><span aria-hidden>✓</span>{pt}</li>
+        ))}
+      </ul>
     </div>
   );
 }
@@ -44,26 +56,29 @@ export default function Certifications() {
 
         <div className="cert-panel" data-reveal>
           <div className="cert-panel-glow" aria-hidden />
-          <div className="cert-frame" data-tilt>
-            {fc.image ? (
-              <Image src={fc.image} alt={fc.imageAlt ?? fc.title} width={1650} height={1170} className="cert-img" />
-            ) : (
-              <CertificatePreview />
-            )}
-            <span className="cert-shine" aria-hidden />
-          </div>
-
-          <div className="cert-copy">
-            <span className="cert-kicker">{fc.kicker}</span>
-            <h3>{fc.title}</h3>
-            <p>{fc.text}</p>
-            <ul>
-              {fc.points.map((pt) => (
-                <li key={pt}><span aria-hidden>✓</span>{pt}</li>
-              ))}
-            </ul>
-          </div>
+          <CertSlider labels={["AICodeX", ...externalCertificates.map((x) => x.issuer)]}>
+            <div style={{ display: "contents" }}>
+              <div className="cert-frame" data-tilt>
+                {fc.image ? (
+                  <Image src={fc.image} alt={fc.imageAlt ?? fc.title} width={1650} height={1170} className="cert-img" />
+                ) : (
+                  <CertificatePreview />
+                )}
+                <span className="cert-shine" aria-hidden />
+              </div>
+              <CertCopy {...fc} />
+            </div>
+            {externalCertificates.map((x) => (
+              <div key={x.issuer} style={{ display: "contents" }}>
+                <div className="cert-frame" data-tilt>
+                  <Image src={x.image} alt={`Sample ${x.issuer} certificate: ${x.title}`} width={x.width} height={x.height} className="cert-img" />
+                </div>
+                <CertCopy kicker={`Sample from ${x.issuer}`} title={x.title} text={x.text} points={x.points} />
+              </div>
+            ))}
+          </CertSlider>
         </div>
+        <p className="cert-note">IBM, Microsoft and Google certificates are samples. Those organisations issue them to people who complete their own course or exam.</p>
 
         <div className="cert-prep-head" data-reveal>
           <h3>Industry certifications our tracks prepare you for</h3>

@@ -42,7 +42,7 @@ export default function Home() {
 
         <Projects />
 
-        {/* Why AICodex — bento */}
+        {/* Why AICodex - bento */}
         <section className="section why" id="why">
           <div className="parallax-blob" data-speed="0.18" aria-hidden />
           <div className="container">
@@ -79,7 +79,7 @@ export default function Home() {
             <div className="journey-sticky" data-reveal>
               <span className="kicker">Your journey</span>
               <h2>From <span className="gradient-text">zero</span> to offer letter in 5 steps.</h2>
-              <p>A structured path with a mentor beside you at every turn — no guesswork, no getting lost in random YouTube playlists.</p>
+              <p>A structured path with a mentor beside you at every turn - no guesswork, no getting lost in random YouTube playlists.</p>
               <a href="#enquire" className="btn btn-primary">Start step 01 today →</a>
             </div>
             <ol className="timeline">
@@ -103,7 +103,7 @@ export default function Home() {
           <div className="container outcomes-inner">
             <div data-reveal>
               <h2>Results that speak <span className="orange">louder</span> than ads.</h2>
-              <p>Our learners don&apos;t just finish courses — they change careers.</p>
+              <p>Our learners don&apos;t just finish courses - they change careers.</p>
             </div>
             <div className="outcome-stats">
               <div data-reveal data-delay="0"><b><span data-count="3.5">0</span>x</b><small>average salary jump for career switchers</small></div>
@@ -141,7 +141,7 @@ export default function Home() {
               <span className="big-quote" aria-hidden>“</span>
               <blockquote>
                 I failed two campus interviews before AICodeX. Six months, twelve projects and countless mock
-                interviews later, I walked into my third one knowing I&apos;d get it — and I did.
+                interviews later, I walked into my third one knowing I&apos;d get it - and I did.
               </blockquote>
               <figcaption>
                 <span className="t-avatar">AP</span>
@@ -173,7 +173,7 @@ export default function Home() {
             <div data-reveal>
               <span className="kicker">Visit us</span>
               <h2>Visit our lab, or <span className="gradient-text">join from anywhere.</span></h2>
-              <p>Walk in for a free counselling session, meet the mentors, and sit in on a live class. Bring your questions — and your curiosity.</p>
+              <p>Walk in for a free counselling session, meet the mentors, and sit in on a live class. Bring your questions - and your curiosity.</p>
               <ul className="contact-list">
                 <li><span>📍</span><div><strong>AICodeX Academy</strong><small>{ADDRESS}</small></div></li>
                 <li><span>📞</span><div><strong><a href={`tel:+91${PHONE}`}>{PHONE_DISPLAY}</a></strong><small>Mon–Sat, 9 AM – 8 PM</small></div></li>
@@ -197,7 +197,7 @@ export default function Home() {
             <div className="section-head left" data-reveal>
               <span className="kicker">FAQs</span>
               <h2>Questions? <span className="gradient-text">Answered.</span></h2>
-              <p>Still unsure? Call us on <a href={`tel:+91${PHONE}`}>{PHONE_DISPLAY}</a> — a real human picks up.</p>
+              <p>Still unsure? Call us on <a href={`tel:+91${PHONE}`}>{PHONE_DISPLAY}</a> - a real human picks up.</p>
             </div>
             <Faq />
           </div>
@@ -208,10 +208,10 @@ export default function Home() {
           <div className="cta-orb" data-speed="0.25" aria-hidden />
           <div className="container cta-grid">
             <div className="cta-copy" data-reveal>
-              <h2>Your AI career starts with <span className="orange">one free class.</span></h2>
+              <h2>Your AI career starts with <span className="orange">one free masterclass.</span></h2>
               <p>Limited seats per batch so every learner gets real mentor time. Reserve yours today.</p>
               <ul className="cta-checks">
-                <li>Free demo class & career counselling</li>
+                <li>Free masterclass & career counselling</li>
                 <li>Live online from anywhere, or at our centre</li>
                 <li>No-cost EMI & scholarships</li>
               </ul>

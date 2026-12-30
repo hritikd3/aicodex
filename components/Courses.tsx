@@ -16,7 +16,7 @@ export default function Courses() {
           <h2>
             One institute. <span className="gradient-text">Every stage</span> of your coding life.
           </h2>
-          <p>From your first line of Python to shipping production AI — pick the track built for where you are today.</p>
+          <p>From your first line of Python to shipping production AI - pick the track built for where you are today.</p>
         </div>
 
         <div className="tabs" role="tablist" data-reveal data-delay="100">

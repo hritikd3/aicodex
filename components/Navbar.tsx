@@ -21,7 +21,7 @@ export default function Navbar() {
         <div className="marquee-inner">
           {Array.from({ length: 2 }).map((_, i) => (
             <span key={i}>
-              🚀 New AI batches starting January 2027 &nbsp;•&nbsp; 🎓 Free demo class, online or at our centre &nbsp;•&nbsp;
+              🚀 New AI batches starting January 2027 &nbsp;•&nbsp; 🎓 Free masterclass, online or at our centre &nbsp;•&nbsp;
               📞 Call {PHONE_DISPLAY} &nbsp;•&nbsp; 💸 No-cost EMI & merit scholarships available &nbsp;•&nbsp;
             </span>
           ))}
@@ -44,7 +44,7 @@ export default function Navbar() {
               <span className="pulse-dot" /> {PHONE_DISPLAY}
             </a>
             <a className="btn btn-primary btn-sm" href="#enquire">
-              Book Free Demo
+              Book Free Masterclass
             </a>
             <button className="burger" aria-label="Menu" onClick={() => setOpen((o) => !o)}>
               <span />

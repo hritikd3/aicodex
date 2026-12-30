@@ -15,13 +15,13 @@ export default function Enquiry({ course = allCourses[0] }: { course?: string })
         e.preventDefault();
         const d = new FormData(e.currentTarget);
         const msg =
-          `Hi AICodeX Academy! I'd like to book a free demo class.\n` +
+          `Hi AICodeX Academy! I'd like to book a free masterclass.\n` +
           `Name: ${d.get("name")}\nPhone: ${d.get("phone")}\nI am a: ${d.get("who")}\nInterested in: ${d.get("course")}`;
         window.open(`https://wa.me/91${PHONE}?text=${encodeURIComponent(msg)}`, "_blank");
         setSent(true);
       }}
     >
-      <h3>Book your free demo class</h3>
+      <h3>Book your free masterclass</h3>
       <p className="muted">Our counsellor will call you back within 24 hours.</p>
       <label>
         Full name
@@ -51,7 +51,7 @@ export default function Enquiry({ course = allCourses[0] }: { course?: string })
         </label>
       </div>
       <button type="submit" className="btn btn-primary btn-lg btn-block">
-        {sent ? "✅ Opening WhatsApp…" : "Book Free Demo →"}
+        {sent ? "✅ Opening WhatsApp…" : "Book Free Masterclass →"}
       </button>
       <small className="muted center">By submitting you agree to be contacted by AICodeX Academy.</small>
     </form>

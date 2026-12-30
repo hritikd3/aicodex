@@ -142,7 +142,7 @@ export const courseTracks: Record<string, { label: string; blurb: string; course
 };
 
 export const features = [
-  { icon: "🧠", title: "AI-first curriculum", text: "Every course teaches you to code with AI copilots, not against them — the way modern teams actually work.", big: true },
+  { icon: "🧠", title: "AI-first curriculum", text: "Every course teaches you to code with AI copilots, not against them - the way modern teams actually work.", big: true },
   { icon: "🏫", title: "Learn from anywhere", text: "Join live online from anywhere in the world, or learn face-to-face in our lab." },
   { icon: "🧑‍🏫", title: "1:1 doubt support", text: "Stuck at 11 PM? Mentors and TAs resolve doubts within hours, not days." },
   { icon: "🚀", title: "Build, don't just watch", text: "Ship real projects to a public portfolio that recruiters can open and click." },
@@ -151,8 +151,8 @@ export const features = [
 ];
 
 export const journey = [
-  { step: "01", title: "Free counselling & demo", text: "Talk to a mentor, attend a free demo class and pick the right track for your goal." },
-  { step: "02", title: "Master the foundations", text: "Programming, logic and maths — taught slowly, clearly and with lots of practice." },
+  { step: "01", title: "Free masterclass & counselling", text: "Talk to a mentor, attend a free masterclass and pick the right track for your goal." },
+  { step: "02", title: "Master the foundations", text: "Programming, logic and maths - taught slowly, clearly and with lots of practice." },
   { step: "03", title: "Build with AI", text: "Hands-on projects every week using real tools: APIs, models, databases and cloud." },
   { step: "04", title: "Capstone & portfolio", text: "Ship a capstone product, publish it on GitHub and present it on demo day." },
   { step: "05", title: "Get hired", text: "Mock interviews, resume polishing and referrals through our placement cell." },
@@ -193,8 +193,8 @@ export const testimonials = [
   { name: "Riya Agrawal", course: "Data Science & Analytics", role: "Now: Data Analyst", text: "SQL and Power BI felt scary before AICodeX. The way they break things down step by step is honestly unmatched." },
   { name: "Mohit Soni", course: "DSA with Java", role: "Now: Software Engineer", text: "The weekly contests and mock interviews gave me the confidence I was missing. I cracked my first product-company offer." },
   { name: "Anjali Tiwari", course: "Full-Stack Development", role: "Now: Freelance Developer", text: "Learning to code with AI tools changed everything. I deliver client websites in half the time now." },
-  { name: "Mrs. Kavita Joshi", course: "Parent — Young Coders", role: "Mother of a Class 8 student", text: "My son built a chatbot and a game in three months. He now spends screen time creating, not just scrolling." },
-  { name: "Harsh Malviya", course: "AI & ML Career Track", role: "Now: AI Intern → Full-time", text: "Doubt support at night, a lab to sit in during the day — the environment pushes you to grow every single week." },
+  { name: "Mrs. Kavita Joshi", course: "Parent - Young Coders", role: "Mother of a Class 8 student", text: "My son built a chatbot and a game in three months. He now spends screen time creating, not just scrolling." },
+  { name: "Harsh Malviya", course: "AI & ML Career Track", role: "Now: AI Intern → Full-time", text: "Doubt support at night, a lab to sit in during the day - the environment pushes you to grow every single week." },
 ];
 
 export const faqs = [
@@ -203,7 +203,7 @@ export const faqs = [
   { q: "Do you provide placement support?", a: "Yes. Our placement cell runs resume reviews, mock interviews, portfolio reviews and referral drives, and keeps supporting you until you land a role." },
   { q: "What are the fees? Is EMI available?", a: `Fees depend on the track and duration. No-cost EMI and merit scholarships are available. Call or WhatsApp us on ${PHONE_DISPLAY} for the current fee structure.` },
   { q: "Will I get a certificate?", a: "Yes. You receive an AICodeX Academy certificate on completion, plus a public project portfolio that matters even more to recruiters." },
-  { q: "Can I attend a demo class before enrolling?", a: "Yes! Book a free demo class and a counselling session — no payment, no pressure." },
+  { q: "Can I attend a masterclass before enrolling?", a: "Yes! Book a free masterclass and a counselling session - no payment, no pressure." },
 ];
 
 /* ---------- Certification ---------- */
@@ -231,6 +231,34 @@ export const featuredCertificate: {
     "Ready to add to LinkedIn and your resume",
   ],
 };
+
+/**
+ * Sample certificates from other organisations, shown after ours in the slider.
+ * They are issued by those organisations, so keep the wording clear about that.
+ */
+export const externalCertificates = [
+  {
+    issuer: "IBM",
+    title: "IBM Skills Network certificate",
+    text: "Finish an IBM Skills Network course and add an IBM certificate to your profile.",
+    points: ["Issued by IBM, not by AICodeX", "For completing the course with a passing grade", "Supports our Data Science and AI tracks"],
+    image: "/certificates/ibm-sample.webp", width: 1200, height: 795,
+  },
+  {
+    issuer: "Microsoft",
+    title: "Power BI Data Analyst Associate",
+    text: "Learn Power BI with us, then take Microsoft's own PL-300 exam to earn this certification.",
+    points: ["Issued by Microsoft, not by AICodeX", "Exam PL-300, Associate level", "Supports our Data Science & Analytics track"],
+    image: "/certificates/microsoft-sample.webp", width: 1200, height: 793,
+  },
+  {
+    issuer: "Google",
+    title: "Google course certificate",
+    text: "Complete a Google course on Coursera and show employers what you learned.",
+    points: ["Issued by Google through Coursera, not by AICodeX", "Covers data models and pipelines", "Supports our Data Science & Analytics track"],
+    image: "/certificates/google-sample.webp", width: 1200, height: 921,
+  },
+];
 
 export type CertPrep = {
   provider: string;

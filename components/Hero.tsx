@@ -85,12 +85,12 @@ export default function Hero() {
               </span>
             </span>
             <br />
-            with live mentors, real AI projects and placement support — from anywhere in the world.
+            with live mentors, real AI projects and placement support - from anywhere in the world.
           </p>
 
           <div className="hero-actions hero-in" style={{ animationDelay: "700ms" }}>
             <a href="#enquire" className="btn btn-primary btn-lg">
-              Book a Free Demo Class <span className="arrow">→</span>
+              Book a Free Masterclass <span className="arrow">→</span>
             </a>
             <a href={`tel:+91${PHONE}`} className="btn btn-ghost btn-lg">
               📞 {PHONE_DISPLAY}
@@ -114,7 +114,7 @@ export default function Hero() {
           <div className="editor depth-2">
             <div className="editor-bar">
               <i /> <i /> <i />
-              <span>career.py — AICodeX</span>
+              <span>career.py - AICodeX</span>
             </div>
             <pre className="editor-body">
               {codeLines.map((l, i) => {
