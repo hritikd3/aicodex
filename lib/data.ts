@@ -274,7 +274,7 @@ export type CertPrep = {
 export const certPrep: CertPrep[] = [
   { provider: "AWS", name: "Certified Cloud Practitioner", code: "CLF-C02", track: "Full-Stack & Cloud", color: "#ff9900" },
   { provider: "AWS", name: "Certified AI Practitioner", code: "AIF-C01", track: "Generative AI & LLMs", color: "#ff9900" },
-  { provider: "Microsoft", badge: "MS", name: "Azure AI Fundamentals", code: "AI-900", track: "AI & Machine Learning", color: "#0078d4" },
+  { provider: "Microsoft", badge: "MS", name: "Azure AI Fundamentals", code: "AI-901", track: "AI & Machine Learning", color: "#0078d4" },
   { provider: "IBM", name: "Data Science Professional Certificate", track: "Data Science", color: "#1f70c1" },
 ];
 
