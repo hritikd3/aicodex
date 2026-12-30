@@ -18,15 +18,21 @@ export const techStack = [
 
 /** Logos in the "top companies" section. Add a transparent PNG or SVG to /public/companies and list it here. */
 export const companies = [
-  { name: "Google", logo: "/companies/google.png", width: 186, height: 67 },
-  { name: "Amazon", logo: "/companies/amazon.png", width: 198, height: 65 },
-  { name: "Microsoft", logo: "/companies/microsoft.png", width: 201, height: 48 },
-  { name: "Netflix", logo: "/companies/netflix.png", width: 170, height: 50 },
-  { name: "Goldman Sachs", logo: "/companies/goldman-sachs.png", width: 187, height: 80 },
-  { name: "Flipkart", logo: "/companies/flipkart.png", width: 200, height: 56 },
-  { name: "PayPal", logo: "/companies/paypal.png", width: 182, height: 50 },
-  { name: "Swiggy", logo: "/companies/swiggy.png", width: 202, height: 62 },
-  { name: "Zomato", logo: "/companies/zomato.png", width: 182, height: 43 },
+  { name: "Google", logo: "/companies/on-white/google.png", width: 131, height: 46 },
+  { name: "Microsoft", logo: "/companies/on-white/microsoft.png", width: 156, height: 39 },
+  { name: "Amazon", logo: "/companies/on-white/amazon.png", width: 197, height: 64 },
+  { name: "IBM", logo: "/companies/on-white/ibm.png", width: 99, height: 44 },
+  { name: "Netflix", logo: "/companies/on-white/netflix.png", width: 170, height: 49 },
+  { name: "TCS", logo: "/companies/on-white/tcs.png", width: 153, height: 44 },
+  { name: "Infosys", logo: "/companies/on-white/infosys.png", width: 111, height: 45 },
+  { name: "Deloitte", logo: "/companies/on-white/deloitte.png", width: 168, height: 35 },
+  { name: "Cognizant", logo: "/companies/on-white/cognizant.png", width: 168, height: 35 },
+  { name: "Capgemini", logo: "/companies/on-white/capgemini.png", width: 171, height: 42 },
+  { name: "Goldman Sachs", logo: "/companies/on-white/goldman-sachs.png", width: 186, height: 79 },
+  { name: "PayPal", logo: "/companies/on-white/paypal.png", width: 182, height: 49 },
+  { name: "Flipkart", logo: "/companies/on-white/flipkart.png", width: 151, height: 44 },
+  { name: "Swiggy", logo: "/companies/on-white/swiggy.png", width: 201, height: 62 },
+  { name: "Zomato", logo: "/companies/on-white/zomato.png", width: 180, height: 41 },
 ];
 
 export type Course = {
@@ -241,21 +247,21 @@ export const externalCertificates = [
     issuer: "IBM",
     title: "IBM Skills Network certificate",
     text: "Finish an IBM Skills Network course and add an IBM certificate to your profile.",
-    points: ["Issued by IBM, not by AICodeX", "For completing the course with a passing grade", "Supports our Data Science and AI tracks"],
+    points: ["Issued by IBM", "For completing the course with a passing grade", "Supports our Data Science and AI tracks"],
     image: "/certificates/ibm-sample.webp", width: 1200, height: 795,
   },
   {
     issuer: "Microsoft",
     title: "Power BI Data Analyst Associate",
     text: "Learn Power BI with us, then take Microsoft's own PL-300 exam to earn this certification.",
-    points: ["Issued by Microsoft, not by AICodeX", "Exam PL-300, Associate level", "Supports our Data Science & Analytics track"],
+    points: ["Issued by Microsoft", "Exam PL-300, Associate level", "Supports our Data Science & Analytics track"],
     image: "/certificates/microsoft-sample.webp", width: 1200, height: 793,
   },
   {
     issuer: "Google",
     title: "Google course certificate",
     text: "Complete a Google course on Coursera and show employers what you learned.",
-    points: ["Issued by Google through Coursera, not by AICodeX", "Covers data models and pipelines", "Supports our Data Science & Analytics track"],
+    points: ["Issued by Google through Coursera", "Covers data models and pipelines", "Supports our Data Science & Analytics track"],
     image: "/certificates/google-sample.webp", width: 1200, height: 921,
   },
 ];
