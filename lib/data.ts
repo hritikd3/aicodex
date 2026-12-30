@@ -174,7 +174,7 @@ export type Mentor = {
 export const mentors: Mentor[] = [
   { name: "Mahendra Patel", role: "Azure Solution Architect & AI Mentor", exp: "14+ yrs in IT",
     bio: "Microsoft Certified Trainer who designs secure, scalable cloud and AI solutions for enterprises. Teaches Azure, Generative AI, AI agents and Copilot.",
-    linkedin: "https://www.linkedin.com/in/mahendra-patel-a93b3168", hue: 18 },
+    photo: "/mentors/mahendra-patel.jpg", linkedin: "https://www.linkedin.com/in/mahendra-patel-a93b3168", hue: 18 },
   { name: "Shazia Umar", role: "Data Science & Analytics Mentor", exp: "9+ yrs in teaching",
     bio: "Faculty lecturer at IET, DAVV, and a former machine learning engineer. Makes Python, Power BI and Tableau easy to learn and use.",
     photo: "https://i.ibb.co/1GLQNWKT/trainer-sazia.png", linkedin: "https://www.linkedin.com/in/shazia-umar-2b0037251/", hue: 280 },
